@@ -1,0 +1,13 @@
+{
+    "model_name": "Tuned XGBoost",
+    "classification_threshold": 0.16,
+    "test_accuracy": 0.887929,
+    "test_precision": 0.69526,
+    "test_recall": 0.868421,
+    "test_f1": 0.772252,
+    "test_f2": 0.827216,
+    "test_roc_auc": 0.953096,
+    "python_version": "3.11.9",
+    "sklearn_version": "1.6.1",
+    "xgboost_version": "3.4.1"
+}

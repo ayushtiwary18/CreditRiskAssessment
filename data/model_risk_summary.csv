@@ -1,0 +1,5 @@
+risk_segment,total_applicants,average_predicted_risk,actual_default_rate
+Low,1216,0.005575,0.6579
+Moderate,1216,0.035270,3.3717
+High,1215,0.104776,8.7243
+Very High,1216,0.729859,74.7533
